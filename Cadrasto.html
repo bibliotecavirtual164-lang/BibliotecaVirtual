@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Criar conta | Biblioteca Virtual</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <main class="auth-page">
+    <aside class="auth-aside">
+      <a class="brand" href="index.html"><span class="brand-mark">B</span><span>Biblioteca Virtual</span></a>
+      <div><span class="eyebrow">Comece hoje</span><h1>Conhecimento para levar com você.</h1><p>Crie sua conta gratuita e faça parte da nossa comunidade de leitores.</p></div>
+      <small>Aprenda no seu ritmo.</small>
+    </aside>
+    <section class="auth-main">
+      <div class="auth-box">
+        <a class="text-link" href="index.html">← Voltar ao início</a>
+        <h2>Crie sua conta</h2>
+        <p>Preencha seus dados para começar.</p>
+        <div id="firebase-notice" class="firebase-notice" hidden>Para ativar o cadastro, preencha <strong>firebase-config.js</strong> e habilite E-mail/Senha no Firebase Authentication.</div>
+        <form id="register-form" method="post">
+          <div class="form-group"><label for="name">Nome completo</label><input id="name" name="name" autocomplete="name" minlength="3" required></div>
+          <div class="form-group"><label for="email">E-mail</label><input id="email" name="email" type="email" autocomplete="email" required></div>
+          <div class="form-row">
+            <div class="form-group"><label for="password">Senha</label><input id="password" name="password" type="password" minlength="6" autocomplete="new-password" required></div>
+            <div class="form-group"><label for="confirm-password">Confirmar senha</label><input id="confirm-password" name="confirmPassword" type="password" minlength="6" autocomplete="new-password" required></div>
+          </div>
+          <div id="form-message" class="form-message" hidden></div>
+          <button class="button full" type="submit">Criar conta</button>
+        </form>
+        <p>Já tem uma conta? <a class="text-link" href="Login.html">Fazer login</a></p>
+      </div>
+    </section>
+  </main>
+  <script type="module" src="Cadrasto.js"></script>
+</body>
+</html>

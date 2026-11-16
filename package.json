@@ -1,0 +1,11 @@
+{
+  "name": "biblioteca-virtual",
+  "version": "2.0.0",
+  "private": true,
+  "description": "Biblioteca virtual com catálogo, pesquisa, autenticação e Firebase Firestore.",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js",
+    "check": "node --check server.js && node --check data.js && node --check index.js && node --check Livros.js && node --check Videos.js && node --check Pesquisa.js && node --check Login.js && node --check Cadrasto.js && node --check Admin.js && node --check Categorias.js"
+  }
+}
