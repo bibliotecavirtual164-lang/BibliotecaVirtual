@@ -1,12 +1,13 @@
 // Cole aqui os dados de Firebase Console > Configurações do projeto > Seus apps.
 // Use somente a configuração pública do app web, nunca uma chave de conta de serviço.
 export const firebaseConfig = {
-  apiKey: 'AIzaSyDA-KlwlI8PhIK71aAcR5eyMImNqWK9bCA',
-  authDomain: 'bibliotecavirtual-40c4f.firebaseapp.com',
-  projectId: 'bibliotecavirtual-40c4f',
-  storageBucket: 'bibliotecavirtual-40c4f.firebasestorage.app',
-  messagingSenderId: '293320464691',
-  appId: '1:293320464691:web:295d902d9360ec4f7b4646'
+  apiKey: 'AIzaSyAuLXhHyxcJuQmukozYq69OLRZGIeprYHQ',
+  authDomain: 'testex-fff0a.firebaseapp.com',
+  databaseURL: 'https://testex-fff0a-default-rtdb.firebaseio.com',
+  projectId: 'testex-fff0a',
+  storageBucket: 'testex-fff0a.firebasestorage.app',
+  messagingSenderId: '950729571992',
+  appId: '1:950729571992:web:9929eddb7e3379d71a5aed'
 };
 
 export const firebaseConfigured = !Object.values(firebaseConfig).some((value) =>
